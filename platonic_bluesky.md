@@ -15,7 +15,7 @@ The paper separates two kinds of positive pair:
 <img src="images/good_bad_views.gif?raw=true" alt="Animation: a good view is two captions of one image. A bad view is two maskings of one caption, and some embedding directions go to the wording."/>
 
 I test and extend this claim with image and alt-text data from the public Bluesky stream.
-All work runs on machines at home.
+All work runs on my own machines.
 
 ### Why Bluesky
 

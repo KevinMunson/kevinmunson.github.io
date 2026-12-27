@@ -3,7 +3,7 @@
 [Back to the portfolio](/)
 
 This is a reproduction of the LittleBit method from Samsung Labs on Qwen3 models, on one
-24 GB GPU at home. The method factorizes each weight matrix, makes the factors binary, and
+24 GB GPU. The method factorizes each weight matrix, makes the factors binary, and
 trains the result with distillation from the full-precision model.
 
 I wanted to know one thing: how far can a compressed small model go on narrow domain work?

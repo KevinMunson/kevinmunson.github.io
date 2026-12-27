@@ -2,7 +2,7 @@
 
 [Back to the portfolio](/)
 
-Three machines at home that run local language models. The first use is a personal agent.
+Three machines that run local language models. The first use is a personal agent.
 The second use is my model experiments. This project is in the design stage.
 
 <img src="images/local_cluster.svg?raw=true" alt="Diagram: the phone and the desktop connect through Tailscale to a router, and the router sends each request to one of three machines."/>
