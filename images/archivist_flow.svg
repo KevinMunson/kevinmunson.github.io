@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Diagram of the Archivist document flow">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect width="600" height="330" fill="#ffffff"/>
+
+  <!-- Curator -->
+  <text x="20" y="24" font-size="13" font-weight="bold" fill="#c2541a">CURATOR: proposes. It cannot write to a system of truth.</text>
+  <g font-size="13" fill="#191919" text-anchor="middle">
+    <rect x="20"  y="38" width="100" height="40" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="70" y="63">Parse</text>
+    <rect x="135" y="38" width="100" height="40" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="185" y="63">Classify</text>
+    <rect x="250" y="38" width="100" height="40" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="300" y="63">Extract</text>
+    <rect x="365" y="38" width="100" height="40" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="415" y="63">Normalize</text>
+    <rect x="480" y="38" width="100" height="40" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="530" y="63">Stage</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="120" y1="58" x2="133" y2="58"/>
+    <line x1="235" y1="58" x2="248" y2="58"/>
+    <line x1="350" y1="58" x2="363" y2="58"/>
+    <line x1="465" y1="58" x2="478" y2="58"/>
+  </g>
+
+  <!-- helpers -->
+  <g font-size="12" fill="#191919" text-anchor="middle">
+    <rect x="150" y="112" width="190" height="46" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="245" y="131">One base model plus one</text>
+    <text x="245" y="147">LoRA adapter for the domain</text>
+    <rect x="355" y="112" width="170" height="46" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="440" y="131">Exact facts from</text>
+    <text x="440" y="147">SQL tools through MCP</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="185" y1="112" x2="185" y2="81"/>
+    <line x1="300" y1="112" x2="300" y2="81"/>
+    <line x1="415" y1="112" x2="415" y2="81"/>
+  </g>
+
+  <!-- gate -->
+  <line x1="20" y1="196" x2="580" y2="196" stroke="#191919" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="200" y="184" width="200" height="24" rx="12" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+  <text x="300" y="201" font-size="13" font-weight="bold" fill="#191919" text-anchor="middle">A person approves</text>
+  <line x1="530" y1="78" x2="530" y2="243" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- Archivist -->
+  <text x="20" y="234" font-size="13" font-weight="bold" fill="#00745d">ARCHIVIST: files the record.</text>
+  <g font-size="13" fill="#191919" text-anchor="middle">
+    <rect x="340" y="246" width="240" height="50" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+    <text x="460" y="267">Deterministic code,</text>
+    <text x="460" y="284">with lineage for each record</text>
+    <rect x="20" y="246" width="240" height="50" rx="6" fill="#e9f2fc" stroke="#257de0" stroke-width="1.5"/>
+    <text x="140" y="276">Systems of truth</text>
+  </g>
+  <line x1="340" y1="271" x2="263" y2="271" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="20" y="318" font-size="11" fill="#666666">No AI step is below the dashed line.</text>
+</svg>

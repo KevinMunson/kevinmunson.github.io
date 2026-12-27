@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Diagram of the data platform architecture">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect width="600" height="400" fill="#ffffff"/>
+
+  <!-- apps -->
+  <text x="20" y="22" font-size="12" font-weight="bold" fill="#666666">FIELD APPS</text>
+  <g font-size="13" fill="#191919" text-anchor="middle">
+    <rect x="20"  y="32" width="176" height="40" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="108" y="57">Crew management</text>
+    <rect x="212" y="32" width="176" height="40" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="300" y="57">Daily reports</text>
+    <rect x="404" y="32" width="176" height="40" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="492" y="57">Job tracking</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="108" y1="72" x2="108" y2="103"/>
+    <line x1="300" y1="72" x2="300" y2="103"/>
+    <line x1="492" y1="72" x2="492" y2="103"/>
+  </g>
+
+  <!-- API -->
+  <rect x="20" y="106" width="560" height="54" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+  <text x="300" y="129" font-size="14" font-weight="bold" fill="#191919" text-anchor="middle">One API: FastAPI on Azure App Service</text>
+  <text x="300" y="148" font-size="12" fill="#444444" text-anchor="middle">Azure AD JWT authentication. A new feature is a new router.</text>
+  <line x1="300" y1="160" x2="300" y2="191" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- DB -->
+  <rect x="20" y="194" width="560" height="54" rx="6" fill="#e9f2fc" stroke="#257de0" stroke-width="1.5"/>
+  <text x="300" y="217" font-size="14" font-weight="bold" fill="#191919" text-anchor="middle">One database: Azure Postgres</text>
+  <text x="300" y="236" font-size="12" fill="#444444" text-anchor="middle">One schema for each domain. Alembic migrations.</text>
+
+  <!-- jobs -->
+  <line x1="300" y1="282" x2="300" y2="251" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="150" y="282" width="300" height="54" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+  <text x="300" y="305" font-size="14" font-weight="bold" fill="#191919" text-anchor="middle">11 scheduled Container App jobs</text>
+  <text x="300" y="324" font-size="12" fill="#444444" text-anchor="middle">One shared image</text>
+
+  <g font-size="12" fill="#191919" text-anchor="middle">
+    <rect x="20" y="288" width="100" height="42" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="70" y="306">Timecards,</text>
+    <text x="70" y="321">employees</text>
+    <rect x="480" y="288" width="100" height="42" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="530" y="313">Fleet data</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="120" y1="309" x2="147" y2="309"/>
+    <line x1="480" y1="309" x2="453" y2="309"/>
+  </g>
+  <g font-size="11" fill="#666666" text-anchor="middle">
+    <text x="70" y="346">each 2 hours</text>
+    <text x="530" y="346">daily, 5 steps</text>
+  </g>
+
+  <!-- foundation -->
+  <rect x="20" y="364" width="560" height="26" rx="6" fill="#f4f4f4"/>
+  <text x="300" y="382" font-size="12" fill="#444444" text-anchor="middle">Bicep templates for the infrastructure. Key Vault with a managed identity.</text>
+</svg>

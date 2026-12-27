@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Diagram of the local model cluster">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect width="600" height="350" fill="#ffffff"/>
+
+  <!-- clients -->
+  <g font-size="13" fill="#191919" text-anchor="middle">
+    <rect x="150" y="16" width="130" height="38" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="215" y="40">Phone</text>
+    <rect x="320" y="16" width="130" height="38" rx="6" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="1.2"/>
+    <text x="385" y="40">Desktop</text>
+  </g>
+  <g stroke="#666666" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="215" y1="54" x2="215" y2="79"/>
+    <line x1="385" y1="54" x2="385" y2="79"/>
+  </g>
+
+  <!-- tailscale -->
+  <rect x="20" y="82" width="560" height="36" rx="18" fill="#e9f2fc" stroke="#257de0" stroke-width="1.5"/>
+  <text x="300" y="105" font-size="13" fill="#191919" text-anchor="middle"><tspan font-weight="bold">Tailscale.</tspan> The servers accept no other connection.</text>
+  <line x1="300" y1="118" x2="300" y2="141" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- router -->
+  <rect x="190" y="144" width="220" height="38" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+  <text x="300" y="168" font-size="13" fill="#191919" text-anchor="middle"><tspan font-weight="bold">Router:</tspan> one model on each box</text>
+  <g stroke="#666666" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M300 182 V198 H108 V215"/>
+    <path d="M300 182 V215"/>
+    <path d="M300 182 V198 H492 V215"/>
+  </g>
+
+  <!-- machines -->
+  <g text-anchor="middle" fill="#191919">
+    <rect x="20" y="218" width="176" height="112" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+    <text x="108" y="241" font-size="13" font-weight="bold">Workstation 1</text>
+    <text x="108" y="261" font-size="12" fill="#444444">Threadripper</text>
+    <text x="108" y="277" font-size="12" fill="#444444">RX 7900 XTX, 24 GB</text>
+    <text x="108" y="293" font-size="12" fill="#444444">Arch Linux</text>
+    <text x="108" y="317" font-size="12">Training, LoRA work</text>
+
+    <rect x="212" y="218" width="176" height="112" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+    <text x="300" y="241" font-size="13" font-weight="bold">Workstation 2</text>
+    <text x="300" y="261" font-size="12" fill="#444444">Threadripper</text>
+    <text x="300" y="277" font-size="12" fill="#444444">RX 7900 XTX, 24 GB</text>
+    <text x="300" y="293" font-size="12" fill="#444444">Windows 11</text>
+    <text x="300" y="317" font-size="12">Small models, fast</text>
+
+    <rect x="404" y="218" width="176" height="112" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+    <text x="492" y="241" font-size="13" font-weight="bold">Halo box</text>
+    <text x="492" y="261" font-size="12" fill="#444444">Ryzen AI Max+ 395</text>
+    <text x="492" y="277" font-size="12" fill="#444444">128 GB unified memory</text>
+    <text x="492" y="293" font-size="12" fill="#444444">Ubuntu Server</text>
+    <text x="492" y="317" font-size="12">Medium model, embedding</text>
+  </g>
+</svg>

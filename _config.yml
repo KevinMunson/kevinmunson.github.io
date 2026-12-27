@@ -2,9 +2,10 @@ title: Kevin Munson # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
 
-  <br>Just a human doing human things<br>
+  <br>Data engineering and local machine learning<br>
 
-  <br> I am interested in cyber security, security analytics, intelligence, and plants. <br>
+  <br>I am a senior data engineer. I build data platforms, and I research small local
+  language models: compression, adapters, and the harness around the model.<br>
 
   <br><a href="https://www.linkedin.com/in/kevin-munson-364a29186/">View My LinkedIn Profile</a> <br>
 

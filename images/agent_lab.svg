@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Diagram of the local agent lab">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect width="600" height="390" fill="#ffffff"/>
+
+  <!-- owner -->
+  <rect x="150" y="14" width="300" height="38" rx="19" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+  <text x="300" y="38" font-size="13" fill="#191919" text-anchor="middle"><tspan font-weight="bold">The owner's chat:</tspan> the only instructions</text>
+  <line x1="300" y1="52" x2="300" y2="77" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- workstation -->
+  <rect x="20" y="80" width="560" height="112" rx="8" fill="#fafafa" stroke="#b5b5b5" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="34" y="100" font-size="12" font-weight="bold" fill="#666666">WORKSTATION: ONE CONTAINER FOR EACH HARNESS</text>
+  <g text-anchor="middle" fill="#191919">
+    <rect x="40" y="112" width="250" height="64" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="165" y="138" font-size="14" font-weight="bold">DeepSeek Harness</text>
+    <text x="165" y="158" font-size="12" fill="#444444">One work folder. No keys.</text>
+    <rect x="310" y="112" width="250" height="64" rx="6" fill="#fdeee5" stroke="#f47230" stroke-width="1.5"/>
+    <text x="435" y="138" font-size="14" font-weight="bold">OpenClaw</text>
+    <text x="435" y="158" font-size="12" fill="#444444">One work folder. No keys.</text>
+  </g>
+
+  <g stroke="#666666" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M300 192 V208 H108 V225"/>
+    <path d="M300 192 V225"/>
+    <path d="M300 192 V208 H492 V225"/>
+  </g>
+
+  <!-- services -->
+  <g text-anchor="middle" fill="#191919">
+    <rect x="20" y="228" width="176" height="96" rx="6" fill="#e2f6f1" stroke="#00b894" stroke-width="1.5"/>
+    <text x="108" y="251" font-size="13" font-weight="bold">Model server</text>
+    <text x="108" y="273" font-size="12" fill="#444444">On the Halo box</text>
+    <text x="108" y="291" font-size="12" fill="#444444">Qwen 4, 35B</text>
+    <text x="108" y="309" font-size="12" fill="#444444">Same routes for each harness</text>
+
+    <rect x="212" y="228" width="176" height="96" rx="6" fill="#e9f2fc" stroke="#257de0" stroke-width="1.5"/>
+    <text x="300" y="251" font-size="13" font-weight="bold">Memory service</text>
+    <text x="300" y="273" font-size="12" fill="#444444">Hindsight, local database</text>
+    <text x="300" y="291" font-size="12" fill="#444444">15 of 41 tools pass</text>
+    <text x="300" y="309" font-size="12" fill="#444444">No delete tool</text>
+
+    <rect x="404" y="228" width="176" height="96" rx="6" fill="#e9f2fc" stroke="#257de0" stroke-width="1.5"/>
+    <text x="492" y="251" font-size="13" font-weight="bold">Workflow gate</text>
+    <text x="492" y="273" font-size="12" fill="#444444">In front of n8n</text>
+    <text x="492" y="291" font-size="12" fill="#444444">26 of 69 tools pass</text>
+    <text x="492" y="309" font-size="12" fill="#444444">No publish tool</text>
+  </g>
+
+  <rect x="20" y="346" width="560" height="30" rx="6" fill="#f4f4f4"/>
+  <text x="300" y="366" font-size="12" fill="#444444" text-anchor="middle">Web pages, files, and tool output are data. Data cannot give an instruction.</text>
+</svg>
