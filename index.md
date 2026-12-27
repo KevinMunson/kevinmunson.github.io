@@ -18,7 +18,7 @@ the public Bluesky stream.
 <br>Agent harnesses in containers on local models, with a memory service, a workflow gate,
 and measured engine speeds.
 
-**[A local LLM cluster at home](/local_cluster)**
+**[A local LLM cluster](/local_cluster)**
 <br>Three machines that serve local models, with Tailscale for access and setup as code.
 
 ---

@@ -1,4 +1,4 @@
-***A local LLM cluster at home***
+***A local LLM cluster***
 
 [Back to the portfolio](/)
 
